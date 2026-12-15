@@ -15,6 +15,8 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 "Noto Sans TC",system-ui,sans-serif}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--river);z-index:10}
 header{background:var(--river);color:#f2f5f3;padding:28px 20px 22px}
+.home-link{display:inline-block;color:#ffd27a;text-decoration:none;font:700 14px "Noto Sans TC",sans-serif;border:1px solid rgba(255,210,122,.6);border-radius:999px;padding:4px 14px;margin-bottom:14px}
+.home-link:hover{background:rgba(255,210,122,.15)}
 .w{max-width:880px;margin:0 auto}
 h1{font:900 clamp(26px,6vw,40px)/1.2 "Noto Serif TC",serif;margin:0 0 6px;letter-spacing:.02em}
 header p{margin:0;opacity:.8}
@@ -76,6 +78,7 @@ label.c.done span.x{text-decoration:line-through;opacity:.55}
 </head>
 <body>
 <header><div class="w">
+<a class="home-link" href="https://lannygmail.github.io/">← 回首頁</a>
 <h1>2026 福達揭陽馬拉松</h1>
 <p>情義揭陽・古城開跑｜11/27（五）–11/30（一）4天3夜</p>
 <div class="cd"><b id="cdn">–</b><span id="cdt">天後起跑（半馬 C 區 11/29 06:50）</span></div>
